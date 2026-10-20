@@ -20,4 +20,4 @@ SyncSettings is a client-side Minecraft mod for **Fabric**, **NeoForge** and **F
 ## Downloads
 
 - Modrinth: `https://modrinth.com/mod/syncsettings`
-- CurseForge: `LINK_HERE`
+- CurseForge: `https://www.curseforge.com/minecraft/mc-mods/syncsettings`
